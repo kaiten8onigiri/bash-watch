@@ -1,6 +1,14 @@
 {
-  "checked_at": "2026-11-23T11:27:34.332787+00:00",
+  "checked_at": "2026-11-30T12:33:51.024894+00:00",
   "items": {
+    "001ca7b4dbb5c17be2b6a6f5": {
+      "source": "Nike JP",
+      "title": "レブロン 24 EP \"The Gifted\"",
+      "url": "https://www.nike.com/jp/t/レブロン-24-ep-the-gifted-バスケットボールシューズ-8w7KnkVL/IO8206-300",
+      "price": null,
+      "availability": null,
+      "image": null
+    },
     "0181951344a813aee52b37d5": {
       "source": "Nike JP",
       "title": "コービー A.D. プロトロ",
@@ -305,6 +313,14 @@
       "availability": null,
       "image": null
     },
+    "34c9696bb2ee7af0f85cb7d1": {
+      "source": "Nike JP",
+      "title": "コービー 3 LOW",
+      "url": "https://www.nike.com/jp/t/コービー-3-low-ジュニア-バスケットボールシューズ-ENcYKbON/IW0828-700",
+      "price": null,
+      "availability": null,
+      "image": null
+    },
     "362e14baa8838699e12fff8f": {
       "source": "Nike JP",
       "title": "トゥエルブ タイム EP",
@@ -365,6 +381,14 @@
       "source": "Under Armour JP",
       "title": "SALE UAロックダウン7 AP（バスケットボール/KIDS） ￥5,775 30%OFF ￥8,250",
       "url": "https://www.underarmour.co.jp/f/dsg-1067523",
+      "price": null,
+      "availability": null,
+      "image": null
+    },
+    "3da4cc96794acd9683b954f5": {
+      "source": "Nike JP",
+      "title": "G.T. フューチャー EP",
+      "url": "https://www.nike.com/jp/t/gt-フューチャー-ep-メンズ-バスケットボールシューズ-7jJ5eabg/IR0149-001",
       "price": null,
       "availability": null,
       "image": null
@@ -473,10 +497,26 @@
       "availability": null,
       "image": null
     },
+    "4d8fdd511df6eb20933c1a96": {
+      "source": "Nike JP",
+      "title": "レブロン 24 EP",
+      "url": "https://www.nike.com/jp/t/レブロン-24-ep-バスケットボールシューズ-ur3YxhAI/IO8202-700",
+      "price": null,
+      "availability": null,
+      "image": null
+    },
     "4e534697a328b43b114a80c5": {
       "source": "Nike JP",
       "title": "ジャ 4 \"Dark Mode\"",
       "url": "https://www.nike.com/jp/t/ジャ-4-dark-mode-ジュニア-バスケットボールシューズ-JEi5oFfr/IM7569-001",
+      "price": null,
+      "availability": null,
+      "image": null
+    },
+    "4f9caa05bd00a9c0803e9239": {
+      "source": "Nike JP",
+      "title": "コービー 9 プロトロ",
+      "url": "https://www.nike.com/jp/t/コービー-9-プロトロ-バスケットボールシューズ-JOiAa2Cr/IO6262-600",
       "price": null,
       "availability": null,
       "image": null
@@ -497,6 +537,14 @@
       "availability": null,
       "image": null
     },
+    "5433243711849f3338cf0b4e": {
+      "source": "Nike JP",
+      "title": "ジョーダン トライアングル PF \"Rui Rising\"",
+      "url": "https://www.nike.com/jp/t/ジョーダン-トライアングル-pf-rui-rising-バスケットボールシューズ-WCMzqAYI/IV4732-100",
+      "price": null,
+      "availability": null,
+      "image": null
+    },
     "56f4c8005c21c86224e77a74": {
       "source": "Nike JP",
       "title": "コービー 3 LOW プロトロ \"Mamba Eterno\"",
@@ -509,6 +557,14 @@
       "source": "Nike JP",
       "title": "ケイトリン 1 \"Cave Stone\" EP",
       "url": "https://www.nike.com/jp/t/ケイトリン-1-cave-stone-ep-バスケットボールシューズ-0YeXY22L/IH7421-101",
+      "price": null,
+      "availability": null,
+      "image": null
+    },
+    "5f7fedc9188f008c780d6892": {
+      "source": "Nike JP",
+      "title": "ケイトリン 1 \"Purple Venom\" EP",
+      "url": "https://www.nike.com/jp/t/ケイトリン-1-purple-venom-ep-バスケットボールシューズ-0YeXY22L/IH7421-500",
       "price": null,
       "availability": null,
       "image": null
@@ -809,6 +865,14 @@
       "availability": null,
       "image": null
     },
+    "910a08cd4e599d09c0bfb883": {
+      "source": "Nike JP",
+      "title": "コービー エア フォース 1 LOW",
+      "url": "https://www.nike.com/jp/t/コービー-エア-フォース-1-low-ジュニアシューズ-bGIoqT8t/IW2226-001",
+      "price": null,
+      "availability": null,
+      "image": null
+    },
     "91358d060a57e0a61898b5c6": {
       "source": "Under Armour JP",
       "title": "SALE 直営限定 在庫残り僅か カリー スポーン フロートロ ＜EXTRATERRESTRIAL＞（バスケットボール/UNISEX） ￥8,800 50%OFF ￥17,600 （5）",
@@ -909,6 +973,14 @@
       "source": "Under Armour JP",
       "title": "UAロックダウン8（バスケットボール/KIDS） ￥8,470",
       "url": "https://www.underarmour.co.jp/f/dsg-1096395",
+      "price": null,
+      "availability": null,
+      "image": null
+    },
+    "adca1390148e355a8988516c": {
+      "source": "Nike JP",
+      "title": "ケイトリン 1 \"Purple Venom\"",
+      "url": "https://www.nike.com/jp/t/ケイトリン-1-purple-venom-ジュニア-バスケットボールシューズ-0YeXY22L/IQ2350-500",
       "price": null,
       "availability": null,
       "image": null
@@ -1073,6 +1145,14 @@
       "availability": null,
       "image": null
     },
+    "d402e64871337169fa47e6e7": {
+      "source": "Nike JP",
+      "title": "テイタム 5 PF",
+      "url": "https://www.nike.com/jp/t/テイタム-5-pf-バスケットボールシューズ-1AyoLkM6/IO1745-004",
+      "price": null,
+      "availability": null,
+      "image": null
+    },
     "d49cc0d57d94bf3389e9038f": {
       "source": "Under Armour JP",
       "title": "SALE カリー 13（バスケットボール/UNISEX） ￥9,196 60%OFF ￥22,990 （1）",
@@ -1101,6 +1181,14 @@
       "source": "Nike JP",
       "title": "コービー 10 プロトロ \"Blue Lagoon\"",
       "url": "https://www.nike.com/jp/t/コービー-10-プロトロ-blue-lagoon-ジュニア-バスケットボールシューズ-nD12ItTi/IV5463-400",
+      "price": null,
+      "availability": null,
+      "image": null
+    },
+    "db7e15873a49c0a3f9be345b": {
+      "source": "Nike JP",
+      "title": "コービー 9 LOW",
+      "url": "https://www.nike.com/jp/t/コービー-9-low-ジュニア-バスケットボールシューズ-vCtmEuk8/IV5466-600",
       "price": null,
       "availability": null,
       "image": null
