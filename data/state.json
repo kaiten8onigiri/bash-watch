@@ -1,5 +1,5 @@
 {
-  "checked_at": "2026-11-30T12:33:51.024894+00:00",
+  "checked_at": "2026-12-07T12:19:05.883330+00:00",
   "items": {
     "001ca7b4dbb5c17be2b6a6f5": {
       "source": "Nike JP",
@@ -69,6 +69,14 @@
       "source": "Nike JP",
       "title": "ナイキ フォース 1 LOW LV8 イージーオン",
       "url": "https://www.nike.com/jp/t/ナイキ-フォース-1-low-lv8-イージーオン-リトルキッズシューズ-aqTLF4oN/IQ2292-001",
+      "price": null,
+      "availability": null,
+      "image": null
+    },
+    "07e03b04274865a58b90dd89": {
+      "source": "Nike JP",
+      "title": "コービー 8",
+      "url": "https://www.nike.com/jp/t/コービー-8-ジュニア-バスケットボールシューズ-crK9eyVj/IV5459-800",
       "price": null,
       "availability": null,
       "image": null
@@ -1025,6 +1033,14 @@
       "availability": null,
       "image": null
     },
+    "b8ee99f0227f037eb9c6b98b": {
+      "source": "Nike JP",
+      "title": "コービー A.D. プロトロ",
+      "url": "https://www.nike.com/jp/t/コービー-ad-プロトロ-バスケットボールシューズ-b9XlqcO5/IO8233-002",
+      "price": null,
+      "availability": null,
+      "image": null
+    },
     "b91df105078fe6afe2e449b6": {
       "source": "Nike JP",
       "title": "ジャ 4 \"Deep Water\" EP",
@@ -1133,6 +1149,14 @@
       "source": "Nike JP",
       "title": "ジョーダン トライアングル PF",
       "url": "https://www.nike.com/jp/t/ジョーダン-トライアングル-pf-バスケットボールシューズ-09RgwOG9/IO0424-900",
+      "price": null,
+      "availability": null,
+      "image": null
+    },
+    "d0e8dfa6e75d765405824628": {
+      "source": "Nike JP",
+      "title": "コービー 10 プロトロ \"Blue Lagoon\"",
+      "url": "https://www.nike.com/jp/t/コービー-10-プロトロ-blue-lagoon-バスケットボールシューズ-KjAaxCDx/IQ5339-400",
       "price": null,
       "availability": null,
       "image": null
@@ -1269,6 +1293,14 @@
       "source": "Nike JP",
       "title": "ナイキ S.T.チャージ \"Halloween\" EP",
       "url": "https://www.nike.com/jp/t/ナイキ-stチャージ-halloween-ep-メンズ-バスケットボールシューズ-3BtP3dWP/IZ2607-200",
+      "price": null,
+      "availability": null,
+      "image": null
+    },
+    "fed5ab84f1fb42624a0e65cd": {
+      "source": "Nike JP",
+      "title": "G.T. フューチャー SE EP",
+      "url": "https://www.nike.com/jp/t/gt-フューチャー-se-ep-メンズ-バスケットボールシューズ-qe8D1kPL/IZ9431-700",
       "price": null,
       "availability": null,
       "image": null
