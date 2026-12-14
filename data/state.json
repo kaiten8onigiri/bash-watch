@@ -1,5 +1,5 @@
 {
-  "checked_at": "2026-12-07T12:19:05.883330+00:00",
+  "checked_at": "2026-12-14T18:07:42.955610+00:00",
   "items": {
     "001ca7b4dbb5c17be2b6a6f5": {
       "source": "Nike JP",
@@ -473,6 +473,14 @@
       "availability": null,
       "image": null
     },
+    "4866d1e0ed081389398f730d": {
+      "source": "Nike JP",
+      "title": "ナイキ エア フォース 1 レトロ",
+      "url": "https://www.nike.com/jp/t/ナイキ-エア-フォース-1-レトロ-メンズシューズ-NEKCN8Aw/JF0682-200",
+      "price": null,
+      "availability": null,
+      "image": null
+    },
     "48b42c4e66cdbaca978f8217": {
       "source": "Nike JP",
       "title": "ジョーダン トライアングル PF",
@@ -905,6 +913,14 @@
       "availability": null,
       "image": null
     },
+    "96374aac74839803596d125a": {
+      "source": "Nike JP",
+      "title": "ナイキ エア フォース 1 LOW プロトロ",
+      "url": "https://www.nike.com/jp/t/ナイキ-エア-フォース-1-low-プロトロ-メンズシューズ-BxoBGjqy/IV4920-001",
+      "price": null,
+      "availability": null,
+      "image": null
+    },
     "9bc5ef8c7de10422503bdc41": {
       "source": "Under Armour JP",
       "title": "SALE フォックス2 （バスケットボール/UNISEX） ￥10,164 40%OFF ￥16,940",
@@ -1257,6 +1273,14 @@
       "availability": null,
       "image": null
     },
+    "f71d2ab1d9d2da52848b9932": {
+      "source": "Nike JP",
+      "title": "レブロン 24 EP",
+      "url": "https://www.nike.com/jp/t/レブロン-24-ep-バスケットボールシューズ-ur3YxhAI/IO8202-500",
+      "price": null,
+      "availability": null,
+      "image": null
+    },
     "f823e88834e7aa53131f890a": {
       "source": "Nike JP",
       "title": "Nike x Hyperice",
@@ -1285,6 +1309,14 @@
       "source": "Under Armour JP",
       "title": "SALE カリー 13（バスケットボール/UNISEX） ￥9,196 60%OFF ￥22,990 （1）",
       "url": "https://www.underarmour.co.jp/f/dsg-1093358",
+      "price": null,
+      "availability": null,
+      "image": null
+    },
+    "fe66439b48c091336a525786": {
+      "source": "Nike JP",
+      "title": "ジャ 4 \"Wheat\" EP",
+      "url": "https://www.nike.com/jp/t/ジャ-4-wheat-ep-バスケットボールシューズ-rlTJld6P/IM4136-701",
       "price": null,
       "availability": null,
       "image": null
