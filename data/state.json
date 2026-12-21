@@ -1,5 +1,5 @@
 {
-  "checked_at": "2026-12-14T18:07:42.955610+00:00",
+  "checked_at": "2026-12-21T09:51:58.063750+00:00",
   "items": {
     "001ca7b4dbb5c17be2b6a6f5": {
       "source": "Nike JP",
@@ -465,6 +465,14 @@
       "availability": null,
       "image": null
     },
+    "4842a4d0f5bdc1014b892afa": {
+      "source": "Nike JP",
+      "title": "ナイキ エア フォース 1 '07 プレミアム",
+      "url": "https://www.nike.com/jp/t/ナイキ-エア-フォース-1-07-プレミアム-メンズシューズ-0L24UuXr/JF1843-010",
+      "price": null,
+      "availability": null,
+      "image": null
+    },
     "484db192af282a03900afac7": {
       "source": "Nike JP",
       "title": "ルカ5",
@@ -881,6 +889,14 @@
       "availability": null,
       "image": null
     },
+    "905d0882f0284f9702a51380": {
+      "source": "Nike JP",
+      "title": "ルカ 77 PF",
+      "url": "https://www.nike.com/jp/t/ルカ-77-pf-バスケットボールシューズ-U5aKeQel/IF1611-005",
+      "price": null,
+      "availability": null,
+      "image": null
+    },
     "910a08cd4e599d09c0bfb883": {
       "source": "Nike JP",
       "title": "コービー エア フォース 1 LOW",
@@ -941,6 +957,14 @@
       "source": "Under Armour JP",
       "title": "SALE 在庫残り僅か カリー フォックス1 ＜THE BEAM＞（バスケットボール/UNISEX） ￥8,580 40%OFF ￥14,300 （3）",
       "url": "https://www.underarmour.co.jp/f/dsg-1071638",
+      "price": null,
+      "availability": null,
+      "image": null
+    },
+    "a071790e62de7d831142a63d": {
+      "source": "Nike JP",
+      "title": "ナイキ エア フォース 1 '07",
+      "url": "https://www.nike.com/jp/t/ナイキ-エア-フォース-1-07-ウィメンズシューズ-928cRq/DD8959-200",
       "price": null,
       "availability": null,
       "image": null
@@ -1169,6 +1193,14 @@
       "availability": null,
       "image": null
     },
+    "d00de84fd229093bee4c4a5d": {
+      "source": "Nike JP",
+      "title": "ジョーダン エアー シリーズ 2 PF",
+      "url": "https://www.nike.com/jp/t/ジョーダン-エアー-シリーズ-2-pf-バスケットボールシューズ-Q61TvTKB/HV4419-003",
+      "price": null,
+      "availability": null,
+      "image": null
+    },
     "d0e8dfa6e75d765405824628": {
       "source": "Nike JP",
       "title": "コービー 10 プロトロ \"Blue Lagoon\"",
@@ -1197,6 +1229,14 @@
       "source": "Under Armour JP",
       "title": "SALE カリー 13（バスケットボール/UNISEX） ￥9,196 60%OFF ￥22,990 （1）",
       "url": "https://www.underarmour.co.jp/f/dsg-1093388",
+      "price": null,
+      "availability": null,
+      "image": null
+    },
+    "d63c5ee46ebe7430bb3e9cf5": {
+      "source": "Nike JP",
+      "title": "Nike Mind 002",
+      "url": "https://www.nike.com/jp/t/mind-002-メンズ-プレゲームシューズ-P2K3Xj0r/HQ4308-001",
       "price": null,
       "availability": null,
       "image": null
