@@ -1,5 +1,5 @@
 {
-  "checked_at": "2026-12-21T09:51:58.063750+00:00",
+  "checked_at": "2026-12-28T10:33:11.585574+00:00",
   "items": {
     "001ca7b4dbb5c17be2b6a6f5": {
       "source": "Nike JP",
@@ -361,6 +361,14 @@
       "availability": null,
       "image": null
     },
+    "3b584a8801f17eee3e9d617e": {
+      "source": "Nike JP",
+      "title": "ナイキ S.T.チャージ \"Detroit Tough\" EP",
+      "url": "https://www.nike.com/jp/t/ナイキ-stチャージ-detroit-tough-ep-バスケットボールシューズ-CsWGo5Tp/IZ6736-400",
+      "price": null,
+      "availability": null,
+      "image": null
+    },
     "3bb3fd1b2c8b80813e5b9120": {
       "source": "Nike JP",
       "title": "ジャ 4 EP \"Nightmare\"",
@@ -421,6 +429,14 @@
       "source": "Under Armour JP",
       "title": "SALE 直営限定 在庫残り僅か フォックス2 ＜LEXINGTON＞（バスケットボール/UNISEX） ￥11,858 30%OFF ￥16,940 （2）",
       "url": "https://www.underarmour.co.jp/f/dsg-1087543",
+      "price": null,
+      "availability": null,
+      "image": null
+    },
+    "43e2cfca8ba331f11f5a5e42": {
+      "source": "Nike JP",
+      "title": "レブロン⁠XXIV \"Lunar New Year\"⁠EP",
+      "url": "https://www.nike.com/jp/t/レブロンxxiv-lunar-new-yearepバスケットボールシューズ-Xk7qce7N/IX0390-500",
       "price": null,
       "availability": null,
       "image": null
@@ -609,6 +625,14 @@
       "availability": null,
       "image": null
     },
+    "6342af721e1646d087b12db7": {
+      "source": "Nike JP",
+      "title": "ルカ 6",
+      "url": "https://www.nike.com/jp/t/ルカ-6-ジュニア-バスケットボールシューズ-JB7MdWg6/IR1112-600",
+      "price": null,
+      "availability": null,
+      "image": null
+    },
     "63dce9ee2233e37775de7734": {
       "source": "Nike JP",
       "title": "ルカ 77 PF",
@@ -653,6 +677,14 @@
       "source": "Nike JP",
       "title": "ナイキ S.T. ダイナマイト x LEGO® コレクション",
       "url": "https://www.nike.com/jp/t/ナイキ-st-ダイナマイト-x-lego-コレクション-ジュニア-バスケットボールシューズ-QD0yLFFe/IU2555-001",
+      "price": null,
+      "availability": null,
+      "image": null
+    },
+    "6a2787386e8d93867c40fc04": {
+      "source": "Nike JP",
+      "title": "ルカ 6 PF",
+      "url": "https://www.nike.com/jp/t/ルカ-6-pf-バスケットボールシューズ-bhY29a9u/IR1261-600",
       "price": null,
       "availability": null,
       "image": null
@@ -1001,6 +1033,14 @@
       "availability": null,
       "image": null
     },
+    "a81bda36710836c0aaa4cc00": {
+      "source": "Nike JP",
+      "title": "Nike Mind 002",
+      "url": "https://www.nike.com/jp/t/mind-002-メンズ-プレゲームシューズ-P2K3Xj0r/HQ4308-003",
+      "price": null,
+      "availability": null,
+      "image": null
+    },
     "a8aa3a9eb06422b4ef2d550f": {
       "source": "Nike JP",
       "title": "KD19 EP \"Green Apple\"",
@@ -1281,10 +1321,34 @@
       "availability": null,
       "image": null
     },
+    "e2592500acc4436f72a56317": {
+      "source": "Nike JP",
+      "title": "ヤニス イモータリティ 5 EP",
+      "url": "https://www.nike.com/jp/t/ヤニス-イモータリティ-5-ep-バスケットボールシューズ-JgiCUhTl/IM5131-008",
+      "price": null,
+      "availability": null,
+      "image": null
+    },
+    "e4c311c4318d84c2a4a1e946": {
+      "source": "Nike JP",
+      "title": "ケイトリン 1 \"I <3 22\" EP",
+      "url": "https://www.nike.com/jp/t/ケイトリン-1-i-3-22-ep-バスケットボールシューズ-j7JTtd1X/JJ9611-900",
+      "price": null,
+      "availability": null,
+      "image": null
+    },
     "e6acba9088ebee0b3e2c810c": {
       "source": "Nike JP",
       "title": "テイタム 5 PF",
       "url": "https://www.nike.com/jp/t/テイタム-5-pf-バスケットボールシューズ-1AyoLkM6/IO1745-401",
+      "price": null,
+      "availability": null,
+      "image": null
+    },
+    "e79219b68544fe97250d0b2c": {
+      "source": "Nike JP",
+      "title": "ナイキ G.T. カット アカデミー 2 EP",
+      "url": "https://www.nike.com/jp/t/ナイキ-gt-カット-アカデミー-2-ep-バスケットボールシューズ-bgvQCw3P/HV9775-107",
       "price": null,
       "availability": null,
       "image": null
